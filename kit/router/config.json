@@ -1,0 +1,17 @@
+{
+  "device_id": "kit-01",
+  "dti_ip": "192.168.8.50",
+  "dti_port": 502,
+  "unit_id": 1,
+  "interval": 3,
+  "server_url": "https://TEN-APP.onrender.com/api/ingest",
+  "api_key": "DOI_THANH_API_KEY",
+  "registers": [
+    {"name": "o2",        "addr": null, "scale": 0.1, "signed": false},
+    {"name": "co2",       "addr": null, "scale": 0.1, "signed": false},
+    {"name": "co",        "addr": null, "scale": 0.1, "signed": false},
+    {"name": "no",        "addr": null, "scale": 0.1, "signed": false},
+    {"name": "flue_temp", "addr": null, "scale": 0.1, "signed": true},
+    {"name": "fuel_flow", "addr": null, "scale": 1,   "signed": false}
+  ]
+}
